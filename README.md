@@ -25,9 +25,9 @@ Ranks and genres come from Rate Your Music's top 10,000 albums ([sameraslan/recm
 2. best rank in Rate Your Music's top 10,000;
 3. number of entries.
 
-## Monday watch
+## The watch
 
-1. The workflow `veille` starts on Monday at 6:49 UTC. `tools/veille.py` reads the eight curators with zero secret (archive.org, Spinitron, Spotify, Openwhyd, two YouTube channels, the WikiNabia API, Dominique Pagani's index of names, the DuckDuckGo index of TikTok), adds one entry per new mention, then gives a checked YouTube video to every entry that still has a search link. Details: [METHOD.md](METHOD.md).
+1. The workflow `veille` starts by hand, in session with the author. `tools/veille.py` reads the eight curators with zero secret (archive.org, Spinitron, Spotify, Openwhyd, two YouTube channels, the WikiNabia API, Dominique Pagani's index of names, the DuckDuckGo index of TikTok), adds one entry per new mention, then gives a checked YouTube video to every entry that still has a search link. Details: [METHOD.md](METHOD.md).
 2. `tools/recalcule.py` recomputes the catalogue; `tools/cassettes.py` presses the cassettes.
 3. The workflow commits « Watch of … » and publishes a release with the new videos and links that play them as YouTube playlists.
 4. At 9:19 UTC, the workflow `curators` of Insert Koin copies `data/kg-vhs-curations.js` into its VHS deck.
@@ -51,7 +51,7 @@ Each label names a genre and a date of the French Republican calendar, in an ink
 | `data/vhs-cassettes.json`, `data/kg-vhs-curations.js` | the cassettes for Insert Koin's deck |
 | `data/rym.json` | Rate Your Music's top 10,000 albums, with YouTube, Bandcamp and Spotify links |
 | `index.html` | the page: general ranking, Top 40, Rate Your Music by genre, tag clouds, catalogue, cassettes |
-| `tools/veille.py` | the Monday harvest, with zero secret |
+| `tools/veille.py` | the harvest, with zero secret |
 | `tools/recalcule.py` | cleans and recomputes the catalogue |
 | `tools/cassettes.py` | presses the cassettes |
 | `tools/self_ids.json` | the curators' own videos, kept out of the listening links |
