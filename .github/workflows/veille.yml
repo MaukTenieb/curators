@@ -1,8 +1,10 @@
 # Watch, run by hand while Mauk Tenieb works with Claude. A program (tools/veille.py) reads the eight curators, with zero secret (sources: METHOD.md),
 # and gives a checked YouTube video to up to 400 entries that still have a search link. It also runs when tools/veille.py changes.
 # When the repo has the secret CLAUDE_CODE_OAUTH_TOKEN, Claude Code also reads the other sources (veille/PROMPT.md).
-# Then the programs recompute the ranking and press the cassettes; each watch commits « Watch of … »
-# and publishes a release with the new videos.
+# Two jobs, under the law of the watch (veille/PROMPT.md):
+#   harvest — the program and Claude Code work with every tool and a read-only token; the job hands over five files;
+#   writing — the clerk (tools/garde.py) checks the five files and writes them, the programs recompute the ranking,
+#             press the cassettes, commit « Watch of … » and publish a release with the new videos.
 name: veille
 
 on:
@@ -12,17 +14,21 @@ on:
     paths: ['tools/veille.py']
 
 permissions:
-  contents: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: veille
   cancel-in-progress: false
 
 jobs:
-  veille:
+  harvest:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions:
+      contents: read
+      id-token: write
+    outputs:
+      day: ${{ steps.date.outputs.day }}
     env:
       HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
     steps:
@@ -51,10 +57,44 @@ jobs:
             --max-turns 300
             --allowedTools "Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Bash(python3:*),Bash(node:*),Bash(ls:*),Bash(cat:*)"
 
+      - name: The five files of the watch
+        uses: actions/upload-artifact@v4
+        with:
+          name: harvest
+          path: |
+            data/catalogue.json
+            data/veille.json
+            data/rym.json
+            data/derniere-veille.md
+            tools/self_ids.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  writing:
+    needs: harvest
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: harvest
+          path: ${{ runner.temp }}/harvest
+
+      - name: Clerk of the watch
+        run: python3 -I tools/garde.py "${{ runner.temp }}/harvest" .
+
       - name: Ranking and cassettes
         run: |
           python3 -I tools/recalcule.py data
-          python3 -I tools/cassettes.py data "${{ steps.date.outputs.day }}"
+          python3 -I tools/cassettes.py data "${{ needs.harvest.outputs.day }}"
           node --check data/kg-vhs-curations.js
 
       - name: Commit
@@ -64,7 +104,7 @@ jobs:
           git config user.email "mauktenieb@gmail.com"
           git add -A data tools
           if git diff --cached --quiet; then echo "change=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "Watch of ${{ steps.date.outputs.day }}"
+          git commit -m "Watch of ${{ needs.harvest.outputs.day }}"
           git push
           echo "change=1" >> "$GITHUB_OUTPUT"
 
@@ -73,6 +113,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "watch-${{ steps.date.outputs.day }}-$(date -u +%H%M)" \
+          gh release create "watch-${{ needs.harvest.outputs.day }}-$(date -u +%H%M)" \
             --title "$(head -n1 data/derniere-veille.md | sed 's/^# //')" \
             --notes-file data/derniere-veille.md
