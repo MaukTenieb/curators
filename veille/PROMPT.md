@@ -10,6 +10,7 @@ The workflow `.github/workflows/veille.yml` runs `tools/veille.py` every Monday:
 4. Every link is an http(s) address.
 5. The clerk (`tools/garde.py`, second job) checks the five files: a file that fails to parse keeps its previous version, a link of another kind becomes an empty field, a tag leaves the text, `self_ids.json` keeps the YouTube ids. Each correction appears in the job summary.
 6. The writing job alone holds the right to write: it runs the clerk, the ranking, the cassettes, the commit and the release.
+7. Every program Claude Code starts (Python, Node) runs in a bubblewrap sandbox, its environment emptied of the Anthropic and cloud credentials (`CLAUDE_CODE_SUBPROCESS_ENV_SCRUB`).
 
 ---
 

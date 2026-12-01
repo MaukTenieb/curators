@@ -31,6 +31,9 @@ jobs:
       day: ${{ steps.date.outputs.day }}
     env:
       HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      # Law of the watch, 7: every program Claude Code starts (Python, Node) runs in a bubblewrap sandbox,
+      # with the Anthropic and cloud credentials taken out of its environment.
+      CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -45,6 +48,13 @@ jobs:
       - name: Harvest (program)
         run: python3 -I tools/veille.py data "${{ steps.date.outputs.day }}"
 
+      - name: Sandbox for the programs of Claude Code (bubblewrap)
+        if: env.HAS_CLAUDE == 'true'
+        run: |
+          sudo apt-get install -y -qq bubblewrap >/dev/null
+          sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --ro-bind / / --dev /dev true && echo "bubblewrap ready"
+
       - name: Harvest of the other sources (Claude Code, with the secret only)
         if: env.HAS_CLAUDE == 'true'
         continue-on-error: true
@@ -56,6 +66,7 @@ jobs:
           claude_args: |
             --max-turns 300
             --allowedTools "Read,Write,Edit,Glob,Grep,WebFetch,WebSearch,Bash(python3:*),Bash(node:*),Bash(ls:*),Bash(cat:*)"
+            --disallowedTools "Read(//proc/**)" "Read(//home/runner/work/_temp/**)"
 
       - name: The five files of the watch
         uses: actions/upload-artifact@v4
