@@ -53,7 +53,7 @@ jobs:
         if: env.HAS_CLAUDE == 'true'
         continue-on-error: true
         run: |
-          sudo apt-get install -y -qq bubblewrap >/dev/null
+          sudo apt-get -qq update && sudo apt-get install -y -qq bubblewrap >/dev/null
           sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || true
           bwrap --ro-bind / / --dev /dev true && echo "bubblewrap ready"
 
