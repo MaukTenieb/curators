@@ -1,4 +1,4 @@
-# Watch, every Monday at 6:49 UTC and by hand. A program (tools/veille.py) reads the eight curators, with zero secret (sources: METHOD.md),
+# Watch, started by hand. A program (tools/veille.py) reads the eight curators, with zero secret (sources: METHOD.md),
 # and gives a checked YouTube video to up to 400 entries that still have a search link. It also runs when tools/veille.py changes.
 # When the repo has the secret CLAUDE_CODE_OAUTH_TOKEN, a run started by hand also lets Claude Code read the other sources (veille/PROMPT.md).
 # Two jobs, under the law of the watch (veille/PROMPT.md):
@@ -8,8 +8,6 @@
 name: veille
 
 on:
-  schedule:
-    - cron: "49 6 * * 1"
   workflow_dispatch:
   push:
     branches: [main]

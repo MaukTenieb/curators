@@ -1,6 +1,6 @@
 # Curators: method
 
-Curators lists the music that eight curators put forward by other artists. Every Monday a watch reads their public sources, adds the new picks to the catalogue, ranks the artists and presses VHS cassettes for the deck of Insert Koin (https://mauktenieb.github.io/insertkoin/). By Mauk Tenieb & Korhogo. In French: [METHODE.md](METHODE.md).
+Curators lists the music that eight curators put forward by other artists. A watch, started by hand, reads their public sources, adds the new picks to the catalogue, ranks the artists and presses VHS cassettes for the deck of Insert Koin (https://mauktenieb.github.io/insertkoin/). By Mauk Tenieb & Korhogo. In French: [METHODE.md](METHODE.md).
 
 ## Curators and sources
 
@@ -49,9 +49,9 @@ The watch leaves out three things:
 
 `data/veille.json` logs each watch: date, number of entries added, count per curator.
 
-## The Monday watch
+## The watch
 
-The workflow `.github/workflows/veille.yml` starts every Monday at 6:49 UTC.
+The workflow `.github/workflows/veille.yml` starts by hand.
 
 1. `tools/veille.py` reads the eight curators with zero secret: The Lowdown on archive.org; Ida B.'s KALX shows on Spinitron and her Spotify playlist; Mauk Tenieb's Openwhyd; the YouTube channels of Alpha-27 and Wyattxhim (titles, descriptions and the videos they link); WikiNabia through its API; Dominique Pagani's index of names; The Micro Archives through the DuckDuckGo index. It adds one entry per new mention and takes the YouTube id the source gives, or the video of the artist's best-ranked album in `rym.json`.
 2. It then searches YouTube for every entry that still have a search link, best-ranked first, and keeps a video when its title or channel names the artist (oEmbed check). Every week the catalogue gains real videos.
