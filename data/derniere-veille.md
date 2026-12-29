@@ -1,37 +1,47 @@
-# Watch of 2026-12-01
+# Watch of 2026-12-29
 
-31 new videos
+41 new videos
 
-- Wulkanaz · Paúrpura Fræovíbôkôs: https://youtu.be/0l9lURd-8tQ
-- Wagner Ödegård · Om Undergång Och De Tretton Järtekn: https://youtu.be/RhAimonim5E
-- Jarnvidr · Landzplågor: https://youtu.be/QlaovX0xeds
-- 01 · Vapour DEMO: https://youtu.be/KUu8mPlGdYo
-- That Which Remains · Demo: https://youtu.be/mmGS5nBGd3I
-- Aleah rerelease · Vapour (Acoustic): https://youtu.be/6avZeB9r6yE
-- Peste Noire · La Sanie des Siècles - Panégyrique de la Dégénérescence: https://youtu.be/JuilkniSuR8
-- Pensées Nocturnes · Grand Guignol Orchestra: https://youtu.be/wzL4bTmkfQk
-- UNGFELL · Mythen, Mären, Pestilenz: https://youtu.be/OY7cUMe57UY
-- Véhémence · Par le Sang Versé -: https://youtu.be/y4DvIuqyEVA
-- Possessed · Death Metal: https://youtu.be/Rlw0GWxgynU
-- Depeche Mode · Depec̤h̤e̤ ̤M̤o̤de V̤i̤o̤l̤a̤tor: https://youtu.be/RQY2-beiZ6o
-- T.H.R.E.E. D.A.Y.S. G.R.A.C.E · ONE X (F.U.L.L A.L.B.U.M): https://youtu.be/qyxU0tzp2RY
-- Children Of Bodom · Follow The Reaper: https://youtu.be/AOBpBOZD8gg
-- The Berzerker · Self-Titled: https://youtu.be/ZfO1PZBiYXI
-- SUICIDE SILENCE · The Cleansing: https://youtu.be/msM_4uznjAg
-- Anaal Nathrakh · In The Constellation Of The Black Widow: https://youtu.be/qeq1LwASogs
-- L.A.D.Y G.A.G.A · T.H.E F.A.M.E M.O.N.S.T.E.R E.P. (F.U.L.L A.L.B.U.M): https://youtu.be/E_5z6d3bcQU
-- Vashti Bunyan · Just Another Diamond Day,: https://youtu.be/2qzFwk29Q48
-- 1971 Comus · First Utterance: https://youtu.be/eFmqHiHMC1Q
-- Coil · Black Antlers: https://youtu.be/kSpAddimH_g
-- Deltron 3030 · Deltron 3030: https://youtu.be/GXAA71V5Fo8
-- Prurient · Frozen Niagara Falls 2015: https://youtu.be/7um2hTf3Rbs
-- Darkwood · Notwendfeuer: https://youtu.be/oiEKP1Tn9eM
-- Xanopticon · Liminal Space: https://youtu.be/qIu2nAnOKZw
-- Mort Garson · Mother Earth's Plantasia: https://youtu.be/SZkR3PyHTs0
-- Johnny Cash · Help Me: https://youtu.be/Az2Av34jNHs
-- Kettle Cadaver · Halloween: https://youtu.be/oG77xYwYnT8
-- Aphasia · 7 Hallucinatory Interludes, Op. 2: https://youtu.be/7JAW7qTdnyM
-- The Beat Of The Earth · The Electronic Hole 1970 CA: https://youtu.be/jb35M1UaQ-g
-- Relatively Clean Rivers · Relatively Clean Rivers: https://youtu.be/z6h-rQmyaag
+- Bull of Heaven: https://youtu.be/MqW4n05lGlU
+- Death Squad · Anthem (90's Radical Power Electronics): https://youtu.be/ORjW0UYywOk
+- Crow's Nest Media · Infester: When Teenagers Make the Most Evil Death Metal Album: https://youtu.be/y1Noo3PP0q4
+- Infester · Darkness Unveiled 1992: https://youtu.be/guTVu3qMe10
+- Threnodist (pre-Infester) · The Vomitous demo: https://youtu.be/_BPFfXGSjms
+- Nedgravd · "Ascension" [Death Metal]: https://youtu.be/n2qTDimOQl0
+- Arizmenda · As Death's Amanuesis Scribes: https://youtu.be/WXtBZodnYZg
+- Maria BC · Marathon: https://youtu.be/rtetcfOvuU0
+- Exxûl · Sealed Into None: https://youtu.be/uyDLYehUJWs
+- Ghostly Kisses · Across the Pond: https://youtu.be/0hybAf5HtYM
+- Emily Scott Robinson · Sea of Ghosts: https://youtu.be/wr0NizEGa88
+- Silver Wings (US) · Hanging Star in the West: https://youtu.be/m2US43ESnW4
+- Fields of Agony (UK) · S/T: https://youtu.be/0e40CWIa-SY
+- Totalitär · S/T 2026: https://youtu.be/atQbEb6sHKk
+- CRUEL FORCE · HANEDA: https://youtu.be/HDbuyp9XT0Y
+- FUNEBRARUM · Beckoning The Void Of Eternal Silence: https://youtu.be/dN2OohB4zEE
+- Chalk · Can't Feel It: https://youtu.be/e-w0bTTYAj4
+- Trespasser · יְהִי אוֹר: https://youtu.be/AC74rqwqy48
+- Bogside Sniper Squadron · S/T [Black Metal / Death Metal]: https://youtu.be/0TvrKNI7ua0
+- Fake Dust · "Decrepitizing Din Of The Cerebral Psyopticon" [Grindcore]: https://youtu.be/aKB04O4zC98
+- Chevalier · Ouverture: The Way Of The Warrior: https://youtu.be/RvYHUAQN4Ts
+- Dälek · Normalized Tragedy: https://youtu.be/K-yijusPbj4
+- Brånd (Austria) · Tåg & Nåcht: https://youtu.be/f60T1jy7ac8
+- DUNGEON SERPENT · Lamentations of the Shadowkingdoms: https://youtu.be/x_sVFIZCJqo
+- CROOKED MOUTH · Cosmic Folklore: https://youtu.be/dQboCiIHa4w
+- Psudoku · Ctrl + Alt + Space: https://youtu.be/HE1jkYUFUXI
+- Christoph de Babalon · A Deluge of Doubts: https://youtu.be/v05zcOAMpY4
+- Ak'chamel · My Ouija Board Spelt S-C-A-M: https://youtu.be/d238nXanDsg
+- BLOOD AND SUN · Aion's Light: https://youtu.be/GwPFWlUT4oc
+- WARNING · Rituals Of Shame: https://youtu.be/nshZj32ok88
+- Miserere Luminis · Sidera: https://youtu.be/8joaAYnTcR4
+- Shovel Dance Collective · Jer the Rigger: https://youtu.be/RfJQ9Mk0UBo
+- Scimitar · Scimitarium II: https://youtu.be/dTiDLCqKut0
+- Cabinet · Deracinated Into Soiled Reliquaries: https://youtu.be/T3QiRn5DJW8
+- ABIGOR · Schlachtgott - 310 P raedominium K yrii 824 –: https://youtu.be/aU2dxgAtqnc
+- Dernière Volonté · Harmonies du soir: https://youtu.be/PMqkmlE5mhQ
+- Slutet · Slutet: https://youtu.be/Y9WakdIPmw0
+- Slutet EP · Slutet (Sweden) -Jihad: https://youtu.be/4POqU6wSZgA
+- Slutet (Sweden) · Love & Beauty: https://youtu.be/bom3zliV2Qw
+- White Filth Vs. ƧLꓵTƎT // Vol.1: · The start of The End Commune..: https://youtu.be/eKsccuu9qGk
+- John Duncan · Blind Date (Part 1) Radio Broadcast: https://youtu.be/CblNtgD8FIQ
 
-Play all: https://www.youtube.com/watch_videos?video_ids=0l9lURd-8tQ,RhAimonim5E,QlaovX0xeds,KUu8mPlGdYo,mmGS5nBGd3I,6avZeB9r6yE,JuilkniSuR8,wzL4bTmkfQk,OY7cUMe57UY,y4DvIuqyEVA,Rlw0GWxgynU,RQY2-beiZ6o,qyxU0tzp2RY,AOBpBOZD8gg,ZfO1PZBiYXI,msM_4uznjAg,qeq1LwASogs,E_5z6d3bcQU,2qzFwk29Q48,eFmqHiHMC1Q,kSpAddimH_g,GXAA71V5Fo8,7um2hTf3Rbs,oiEKP1Tn9eM,qIu2nAnOKZw,SZkR3PyHTs0,Az2Av34jNHs,oG77xYwYnT8,7JAW7qTdnyM,jb35M1UaQ-g,z6h-rQmyaag
+Play all: https://www.youtube.com/watch_videos?video_ids=MqW4n05lGlU,ORjW0UYywOk,y1Noo3PP0q4,guTVu3qMe10,_BPFfXGSjms,n2qTDimOQl0,WXtBZodnYZg,rtetcfOvuU0,uyDLYehUJWs,0hybAf5HtYM,wr0NizEGa88,m2US43ESnW4,0e40CWIa-SY,atQbEb6sHKk,HDbuyp9XT0Y,dN2OohB4zEE,e-w0bTTYAj4,AC74rqwqy48,0TvrKNI7ua0,aKB04O4zC98,RvYHUAQN4Ts,K-yijusPbj4,f60T1jy7ac8,x_sVFIZCJqo,dQboCiIHa4w,HE1jkYUFUXI,v05zcOAMpY4,d238nXanDsg,GwPFWlUT4oc,nshZj32ok88,8joaAYnTcR4,RfJQ9Mk0UBo,dTiDLCqKut0,T3QiRn5DJW8,aU2dxgAtqnc,PMqkmlE5mhQ,Y9WakdIPmw0,4POqU6wSZgA,bom3zliV2Qw,eKsccuu9qGk,CblNtgD8FIQ
