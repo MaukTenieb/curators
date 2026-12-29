@@ -1,6 +1,6 @@
-# Watch, run by hand while Mauk Tenieb works with Claude. A program (tools/veille.py) reads the eight curators, with zero secret (sources: METHOD.md),
+# Watch, every Monday at 6:49 UTC and by hand. A program (tools/veille.py) reads the eight curators, with zero secret (sources: METHOD.md),
 # and gives a checked YouTube video to up to 400 entries that still have a search link. It also runs when tools/veille.py changes.
-# When the repo has the secret CLAUDE_CODE_OAUTH_TOKEN, Claude Code also reads the other sources (veille/PROMPT.md).
+# When the repo has the secret CLAUDE_CODE_OAUTH_TOKEN, a run started by hand also lets Claude Code read the other sources (veille/PROMPT.md).
 # Two jobs, under the law of the watch (veille/PROMPT.md):
 #   harvest — the program and Claude Code work with every tool and a read-only token; the job hands over five files;
 #   writing — the clerk (tools/garde.py) checks the five files and writes them, the programs recompute the ranking,
@@ -8,6 +8,8 @@
 name: veille
 
 on:
+  schedule:
+    - cron: "49 6 * * 1"
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,7 +32,7 @@ jobs:
     outputs:
       day: ${{ steps.date.outputs.day }}
     env:
-      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      HAS_CLAUDE: ${{ github.event_name == 'workflow_dispatch' && secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
       # Law of the watch, 7: every program Claude Code starts (Python, Node) runs in a bubblewrap sandbox,
       # with the Anthropic and cloud credentials taken out of its environment.
       CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
